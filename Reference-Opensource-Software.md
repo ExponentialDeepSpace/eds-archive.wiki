@@ -1,6 +1,6 @@
 AWESOMEs
 --------
-1. [awesome-space](https://github.com/dmccomas/awesome-space)
+1. [awesome-space](https://github.com/orbitalindex/awesome-space)
 1. [Awesome Open Space](https://gitlab.com/librespacefoundation/awesome-open-space)
 
 Ground Tools/Utilities/Visualization

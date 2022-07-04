@@ -71,6 +71,11 @@ Articles:
 1. [Xen on ARM Real Time Analysis](https://wiki.xenproject.org/wiki/Xen_on_ARM_Real_Time_Analysis)
 1. [Guaranteed Hard Real-time Response and Determinism from Aitech's Space SBC Processor Using NASA cFS Linux](https://militaryembedded.com/comms/satellites/guaranteed-hard-real-time-response-and-determinism-from-aitechs-space-sbc-processor-using-nasa-cfs-linux)
 
+Youtube Channels
+--------
+1. [CubeSat](https://www.youtube.com/channel/UCENz0fNHsDR8Kz3jM6C_VWw)
+1. [NanoAvionics](https://www.youtube.com/channel/UCAC-cG6R-O7_ADc-PtcMbXw)
+
 Commercials
 --------
 1. [cubesatshop](https://www.cubesatshop.com/): One-stop webshop for CubeSats and Nanosats

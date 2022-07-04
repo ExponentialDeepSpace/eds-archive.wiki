@@ -75,6 +75,7 @@ Youtube Channels
 --------
 1. [CubeSat](https://www.youtube.com/channel/UCENz0fNHsDR8Kz3jM6C_VWw)
 1. [NanoAvionics](https://www.youtube.com/channel/UCAC-cG6R-O7_ADc-PtcMbXw)
+1. [SSTR](https://www.youtube.com/c/sstrl)
 
 Commercials
 --------

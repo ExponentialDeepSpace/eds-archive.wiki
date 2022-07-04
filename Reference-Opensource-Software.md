@@ -70,6 +70,7 @@ Articles:
 -------
 1. [Xen on ARM Real Time Analysis](https://wiki.xenproject.org/wiki/Xen_on_ARM_Real_Time_Analysis)
 1. [Guaranteed Hard Real-time Response and Determinism from Aitech's Space SBC Processor Using NASA cFS Linux](https://militaryembedded.com/comms/satellites/guaranteed-hard-real-time-response-and-determinism-from-aitechs-space-sbc-processor-using-nasa-cfs-linux)
+1. [ARIANE 5 Flight 501 Failure](http://sunnyday.mit.edu/accidents/Ariane5accidentreport.html)
 
 Youtube Channels
 --------

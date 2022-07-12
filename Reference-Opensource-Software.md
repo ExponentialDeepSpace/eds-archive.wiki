@@ -4,7 +4,7 @@ AWESOMEs
 1. [awesome-space](https://github.com/orbitalindex/awesome-space)
 2. [Awesome Open Space](https://gitlab.com/librespacefoundation/awesome-open-space)
 3. NASA Small Spacecraft SOTA
-    - https://www.nasa.gov/sites/default/files/atoms/files/8.soa_avionics_2021.pdf
+  - https://www.nasa.gov/sites/default/files/atoms/files/8.soa_avionics_2021.pdf
 
 Ground Tools/Utilities/Visualization
 ---------

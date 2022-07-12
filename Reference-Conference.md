@@ -14,6 +14,7 @@ Driving Innovation in the ATS Market
 - https://ntrs.nasa.gov/api/citations/20180004166/downloads/20180004166.pdf
 
 21st Annual Small Payload Rideshare Symposium, 2019
+
 NASA Wallops Overview of Rideshare Mission Integration Capability
 - https://ntrs.nasa.gov/api/citations/20190025974/downloads/20190025974.pdf
 

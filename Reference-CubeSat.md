@@ -8,6 +8,9 @@ Arcsecond Space Telescope Enabling Research in Astrophysics, overview
   - Patent http://patft1.uspto.gov/netacgi/nph-Parser?patentnumber=8772690
   - https://exoplanetarchive.ipac.caltech.edu/docs/ASTERIA_data_guide_v2.pdf
 - https://www.jpl.nasa.gov/missions/arcsecond-space-telescope-enabling-research-in-astrophysics-extended
+  - AutoNav
+  - MEXEC
+  - MONSID
 - Data https://exoplanetarchive.ipac.caltech.edu/docs/ASTERIAMission.html
 - https://directory.eoportal.org/web/eoportal/satellite-missions/a/asteria
 

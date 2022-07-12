@@ -52,4 +52,14 @@ cortex-160-flight-computer
 - TID Radiation analysis up to 15 krad
 - Thermal Vacuum testing from -30 to +60 degrees C (operational), -40 to +70 degrees C (non-operational)
 
+# Subsystem
 
+## Star tracker
+
+- [Development of CubeStar: A CubeSat-Compatible Star Tracker, thesis, 2013](https://core.ac.uk/download/pdf/37420644.pdf)
+- [Using CubeSat-micro-satellite technology to demonstrate the Autonomous Assembly of a Reconfigurable Space Telescope (AAReST), underwood2015.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9091057/Using.CubeSat-micro-satellite.technology.to.demonstrate.the.Autonomous.Assembly.of.a.Reconfigurable.Space.Telescope.AAReST.underwood2015.pdf)
+- [Camera Calibration from a Single Night Sky Image, CVPR2014_VRVis_2005_11_04_11_56_14.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9091076/Camera.Calibration.from.a.Single.Night.Sky.Image.CVPR2014_VRVis_2005_11_04_11_56_14.pdf)
+
+## OBC, onboard computer
+
+- [Development of an onboard computer (OBC) for a CubeSat, thesis, 2013](https://core.ac.uk/download/pdf/148365077.pdf)

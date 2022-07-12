@@ -36,7 +36,10 @@ Arcsecond Space Telescope Enabling Research in Astrophysics
 
 # Spaceflight Sherpa
 
+<img width="792" alt="Sherpa_trio_whbkgrd" src="https://user-images.githubusercontent.com/1320252/178441887-1588235a-93dc-48e2-b9e6-eea85e5355dd.png">
+
 - https://directory.eoportal.org/web/eoportal/satellite-missions/content/-/article/sherpa
+- [Spaceflight Secondary Payload System (SSPS) and SHERPA Tug - A New Business Model for Secondary and Hosted Payloads, 2012](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1049&context=smallsat)
 - [Deploying 87 Satellites in One Launch: Design trades completed for the 2015 SHERPA flight hardware, 2015](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=3171&context=smallsat)
   - [Deploying 87 Satellites in One Launch_  Design trades completed f.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9090712/Deploying.87.Satellites.in.One.Launch_.Design.trades.completed.f.pdf)
 

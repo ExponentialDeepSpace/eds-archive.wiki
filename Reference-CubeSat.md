@@ -2,7 +2,9 @@
 
 ![Asteria_4_16 width-1800](https://user-images.githubusercontent.com/1320252/178411716-ab65bb99-8800-44ab-aa6e-b8b83e35ec49.jpg)
 
-Arcsecond Space Telescope Enabling Research in Astrophysics, overview
+## Overview
+
+Arcsecond Space Telescope Enabling Research in Astrophysics
 - https://www.jpl.nasa.gov/missions/arcsecond-space-telescope-enabling-research-in-astrophysics-asteria
   - Thesis [ScD Thesis by C. Pong](https://dspace.mit.edu/handle/1721.1/90732)
   - Patent http://patft1.uspto.gov/netacgi/nph-Parser?patentnumber=8772690
@@ -14,7 +16,8 @@ Arcsecond Space Telescope Enabling Research in Astrophysics, overview
 - Data https://exoplanetarchive.ipac.caltech.edu/docs/ASTERIAMission.html
 - https://directory.eoportal.org/web/eoportal/satellite-missions/a/asteria
 
-Publications
+## Publications
+
 - [On-Orbit Results and Lessons Learned from the ASTERIA Space Telescope Mission, caltech, 2018](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=4067&context=smallsat)
 
 <img width="717" alt="image" src="https://user-images.githubusercontent.com/1320252/178420706-23ad3d4f-8b6f-436b-bf09-063cc564b1e4.png">
@@ -23,7 +26,7 @@ Publications
 - [Camera Modeling, Centroiding Performance, and Geometric Camera Calibration on ASTERIA, 2019](https://trs.jpl.nasa.gov/bitstream/handle/2014/49220/CL%2318-7299.pdf?sequence=1)
 
 
-Electronics and Software
+## Electronics and Software
 
 ![Asteria_Auto12](https://user-images.githubusercontent.com/1320252/178410938-71f89358-354b-4eb1-927b-b4409a687333.jpeg)
 

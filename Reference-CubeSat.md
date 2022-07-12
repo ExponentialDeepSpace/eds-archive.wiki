@@ -30,3 +30,20 @@ Electronics and Software
 - [Applying the F Prime Flight Software Framework to the ASTERIA CubeSat, CubeSat Workshop, 2018](https://trs.jpl.nasa.gov/bitstream/handle/2014/49506/CL%2318-1999.pdf?sequence=1)
   - [F Prime: An Open-Source Framework for Small-Scale Flight Software Systems, 2018_220136003.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9090022/F.Prime-.An.Open-Source.Framework.for.Small-Scale.Flight.Software.Systems.2018_220136003.pdf)
 - [CORTEX 160 Flight Computer](https://satsearch.co/products/spaceflight-industries-inc-cortex-160-flight-computer) from Spaceflight Industries
+
+# Spaceflight Sherpa
+
+- https://directory.eoportal.org/web/eoportal/satellite-missions/content/-/article/sherpa
+- [Deploying 87 Satellites in One Launch: Design trades completed for the 2015 SHERPA flight hardware, 2015](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=3171&context=smallsat)
+  - [Deploying 87 Satellites in One Launch_  Design trades completed f.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9090712/Deploying.87.Satellites.in.One.Launch_.Design.trades.completed.f.pdf)
+
+cortex-160-flight-computer
+- https://satsearch.co/products/spaceflight-industries-inc-cortex-160-flight-computer
+- https://spaceflight.com/cortex-avionics-complete-space-qualification/
+- Shock testing
+  - Random Vibration testing at 17.9 grms (non-operational), 4.27 grms (operational)
+- SEE Radiation Testing up to 37 MeV
+- TID Radiation analysis up to 15 krad
+- Thermal Vacuum testing from -30 to +60 degrees C (operational), -40 to +70 degrees C (non-operational)
+
+

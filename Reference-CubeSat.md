@@ -22,9 +22,11 @@ Publications
 - [Demonstrating high-precision photometry with a CubeSat: ASTERIA observations of 55 Cancri e, 2020](https://arxiv.org/pdf/2005.14155.pdf)
 - [Camera Modeling, Centroiding Performance, and Geometric Camera Calibration on ASTERIA, 2019](https://trs.jpl.nasa.gov/bitstream/handle/2014/49220/CL%2318-7299.pdf?sequence=1)
 
+
 Electronics and Software
 
 ![Asteria_Auto12](https://user-images.githubusercontent.com/1320252/178410938-71f89358-354b-4eb1-927b-b4409a687333.jpeg)
 
 - [Applying the F Prime Flight Software Framework to the ASTERIA CubeSat, CubeSat Workshop, 2018](https://trs.jpl.nasa.gov/bitstream/handle/2014/49506/CL%2318-1999.pdf?sequence=1)
+  - [F Prime: An Open-Source Framework for Small-Scale Flight Software Systems, 2018_220136003.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9090022/F.Prime-.An.Open-Source.Framework.for.Small-Scale.Flight.Software.Systems.2018_220136003.pdf)
 - [CORTEX 160 Flight Computer](https://satsearch.co/products/spaceflight-industries-inc-cortex-160-flight-computer) from Spaceflight Industries

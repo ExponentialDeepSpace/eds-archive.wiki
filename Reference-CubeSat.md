@@ -1,11 +1,23 @@
 # Asteria
 
+![Asteria_4_16 width-1800](https://user-images.githubusercontent.com/1320252/178411716-ab65bb99-8800-44ab-aa6e-b8b83e35ec49.jpg)
+
 Arcsecond Space Telescope Enabling Research in Astrophysics, overview
 - https://www.jpl.nasa.gov/missions/arcsecond-space-telescope-enabling-research-in-astrophysics-asteria
   - Thesis [ScD Thesis by C. Pong](https://dspace.mit.edu/handle/1721.1/90732)
   - Patent http://patft1.uspto.gov/netacgi/nph-Parser?patentnumber=8772690
+  - https://exoplanetarchive.ipac.caltech.edu/docs/ASTERIA_data_guide_v2.pdf
 - https://www.jpl.nasa.gov/missions/arcsecond-space-telescope-enabling-research-in-astrophysics-extended
+- Data https://exoplanetarchive.ipac.caltech.edu/docs/ASTERIAMission.html
 - https://directory.eoportal.org/web/eoportal/satellite-missions/a/asteria
 
 Publications
 - [On-Orbit Results and Lessons Learned from the ASTERIA Space Telescope Mission, caltech, 2018](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=4067&context=smallsat)
+- [Demonstrating high-precision photometry with a CubeSat: ASTERIA observations of 55 Cancri e, 2020](https://arxiv.org/pdf/2005.14155.pdf)
+
+Electronics and Software
+
+![Asteria_Auto12](https://user-images.githubusercontent.com/1320252/178410938-71f89358-354b-4eb1-927b-b4409a687333.jpeg)
+
+- [Applying the F Prime Flight Software Framework to the ASTERIA CubeSat, CubeSat Workshop, 2018](https://trs.jpl.nasa.gov/bitstream/handle/2014/49506/CL%2318-1999.pdf?sequence=1)
+- [CORTEX 160 Flight Computer](https://satsearch.co/products/spaceflight-industries-inc-cortex-160-flight-computer) from Spaceflight Industries

@@ -16,7 +16,9 @@ Arcsecond Space Telescope Enabling Research in Astrophysics, overview
 
 Publications
 - [On-Orbit Results and Lessons Learned from the ASTERIA Space Telescope Mission, caltech, 2018](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=4067&context=smallsat)
+
 <img width="717" alt="image" src="https://user-images.githubusercontent.com/1320252/178420706-23ad3d4f-8b6f-436b-bf09-063cc564b1e4.png">
+
 - [Demonstrating high-precision photometry with a CubeSat: ASTERIA observations of 55 Cancri e, 2020](https://arxiv.org/pdf/2005.14155.pdf)
 - [Camera Modeling, Centroiding Performance, and Geometric Camera Calibration on ASTERIA, 2019](https://trs.jpl.nasa.gov/bitstream/handle/2014/49220/CL%2318-7299.pdf?sequence=1)
 

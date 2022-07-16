@@ -35,12 +35,15 @@ The Art of Space Engineering
 
 # Other resource
 
+cubesat
 - https://www.nasa.gov/content/cubesat-launch-initiative-resources
   - [CubeSat 101: Basic Concepts and Processes for First-Time CubeSat Developers (pdf)](https://www.nasa.gov/sites/default/files/atoms/files/nasa_csli_cubesat_101_508.pdf)
 
+awesome list
 - https://gitlab.com/librespacefoundation/awesome-open-space
 - https://github.com/orbitalindex/awesome-space
 
+objects tracking
 - https://github.com/jeyoder/StuffInSpace
   - https://ajmas.github.io/ThingsInSpace/
   - https://sky.rogue.space/

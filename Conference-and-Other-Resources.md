@@ -40,3 +40,7 @@ The Art of Space Engineering
 
 - https://gitlab.com/librespacefoundation/awesome-open-space
 - https://github.com/orbitalindex/awesome-space
+
+- https://github.com/jeyoder/StuffInSpace
+  - https://ajmas.github.io/ThingsInSpace/
+  - https://sky.rogue.space/

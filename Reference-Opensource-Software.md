@@ -56,8 +56,9 @@ Libraries:
 cFS Reference Platforms
 ----------
 1. [(raspberrypi)FreeRTOS + cFS](https://github.com/pztrick/cfs-freertos)
-2. [RaspberryPi + Linux + cFS](https://github.com/OpenSatKit/pi-sat)
-3. [BeagleBone + RTEMS + cFS](https://github.com/alanc98/rtems-cfs-demo)
+1. [RaspberryPi + Linux + cFS](https://github.com/OpenSatKit/pi-sat)
+1. [BeagleBone + RTEMS + cFS](https://github.com/alanc98/rtems-cfs-demo)
+1. [FreeRTOS + cFS(Not Opensourced)](https://metecs.com/presentation-implementation-of-cfs-for-freertos/), [metecs](https://metecs.com/software/)
 
 Reference Implementation
 -----------
@@ -95,3 +96,4 @@ Commercials
 --------
 1. [cubesatshop](https://www.cubesatshop.com/): One-stop webshop for CubeSats and Nanosats
 1. [satsearch](https://satsearch.co/)
+1. [metecs](https://metecs.com/software/): METECS has extensive experience developing advanced custom software for both government and industrial applications. 

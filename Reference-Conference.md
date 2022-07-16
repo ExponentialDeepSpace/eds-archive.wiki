@@ -32,3 +32,8 @@ SSO-A: The First Large Commercial Dedicated Rideshare Mission
 
 The Art of Space Engineering
 - https://rss.com/podcasts/theartofspaceeng/
+
+# Other resource
+
+- https://www.nasa.gov/content/cubesat-launch-initiative-resources
+  - [CubeSat 101: Basic Concepts and Processes for First-Time CubeSat Developers (pdf)](https://www.nasa.gov/sites/default/files/atoms/files/nasa_csli_cubesat_101_508.pdf)

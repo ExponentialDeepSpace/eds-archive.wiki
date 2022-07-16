@@ -53,6 +53,11 @@ Libraries:
 1. [LibreCube](https://librecube.org/): Open Source Space and Earth Exploration
 1. [NanoSat MO Framework](https://nanosat-mo-framework.github.io/): A software framework for small satellites
 
+cFS Reference Platforms
+----------
+1. [(raspberrypi)FreeRTOS + cFS](https://github.com/pztrick/cfs-freertos)
+2. [RaspberryPi + Linux + cFS](https://github.com/OpenSatKit/pi-sat)
+3. [BeagleBone + RTEMS + cFS](https://github.com/alanc98/rtems-cfs-demo)
 
 Reference Implementation
 -----------

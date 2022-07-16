@@ -34,6 +34,10 @@ Arcsecond Space Telescope Enabling Research in Astrophysics
   - [F Prime: An Open-Source Framework for Small-Scale Flight Software Systems, 2018_220136003.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9090022/F.Prime-.An.Open-Source.Framework.for.Small-Scale.Flight.Software.Systems.2018_220136003.pdf)
 - [CORTEX 160 Flight Computer](https://satsearch.co/products/spaceflight-industries-inc-cortex-160-flight-computer) from Spaceflight Industries
 
+# Phoenix CubeSat
+
+- https://phxcubesat.asu.edu/resources/documents
+
 # Spaceflight Sherpa
 
 <img width="792" alt="Sherpa_trio_whbkgrd" src="https://user-images.githubusercontent.com/1320252/178441887-1588235a-93dc-48e2-b9e6-eea85e5355dd.png">

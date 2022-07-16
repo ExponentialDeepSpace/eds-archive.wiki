@@ -27,3 +27,8 @@ Small Satellite Conference
 
 SSO-A: The First Large Commercial Dedicated Rideshare Mission
 - https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=4073&context=smallsat
+
+# Podcast
+
+The Art of Space Engineering
+- https://rss.com/podcasts/theartofspaceeng/

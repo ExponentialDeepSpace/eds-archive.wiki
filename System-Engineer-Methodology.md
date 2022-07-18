@@ -16,6 +16,9 @@ Arcadia methodology
 Brief introduction
 - https://www.eclipse.org/capella/features.html
 
+Online User Manual
+- https://github.com/eclipse/capella/wiki/
+
 ## Git
 
 - https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.git.doc/html/GitAdapter/GitAdapter.mediawiki

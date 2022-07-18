@@ -66,3 +66,7 @@ Modeling & Simulation of CubeSat-based Missions'Concept of Operations | Endurosa
 - https://www.youtube.com/watch?v=HhB-Ao1tpaY
 - https://www.slideshare.net/Obeo_corp/webinar-modeling-simulation-of-cubesatbased-missionsconcept-of-operations/
 - [Conops2M: Concept of Operations Modelling for CubeSat-based Space Missions, thesis, 2021](http://mtc-m21c.sid.inpe.br/col/sid.inpe.br/mtc-m21c/2021/02.21.20.48/doc/publicacao.pdf)
+
+# OpenMBEE
+
+- https://www.openmbee.org/projects.html

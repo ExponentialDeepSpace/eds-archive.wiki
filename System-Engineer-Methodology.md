@@ -8,10 +8,14 @@ EDS MBSE notes
 Equivalences and differences between Arcadia/Capella and SysML (by Thales & Obeo) | Webinar Capella
 - https://www.youtube.com/watch?v=qFfj8K3uj3Y
 
+![image](https://user-images.githubusercontent.com/1320252/179624160-68ea7790-b58c-42a1-be18-a95f2041eba0.png)
+
 Evaluating arcadia/capella vs. oosem/sysml for system, Purdue, thesis
 - https://core.ac.uk/download/pdf/222574533.pdf
 
 # Capella
+
+![image](https://user-images.githubusercontent.com/1320252/179623904-6af6faa6-51c8-4ba7-ae59-082f22e538b9.png)
 
 Pros:
 - Open source

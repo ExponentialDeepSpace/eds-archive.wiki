@@ -1,5 +1,15 @@
-Overall
+# Overall
+
+EDS MBSE notes
 - https://github.com/ExponentialDeepSpace/eds-archive/issues/22
+
+## Comparison
+
+Equivalences and differences between Arcadia/Capella and SysML (by Thales & Obeo) | Webinar Capella
+- https://www.youtube.com/watch?v=qFfj8K3uj3Y
+
+Evaluating arcadia/capella vs. oosem/sysml for system, Purdue, thesis
+- https://core.ac.uk/download/pdf/222574533.pdf
 
 # Capella
 

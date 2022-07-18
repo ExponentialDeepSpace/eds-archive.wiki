@@ -81,5 +81,7 @@ OpenMMBS X Capella
 - https://github.com/labs4capella/mms-capella/issues/10 admin/admin
 - https://github.com/labs4capella/mms-capella/wiki/User-Guide
 
+![image](https://user-images.githubusercontent.com/1320252/179632514-813931f2-4d39-4a2b-8514-55813c83aed2.png)
+
 openmbeeguest/guest
 - https://mms.openmbee.org/alfresco/mmsapp/mms.html

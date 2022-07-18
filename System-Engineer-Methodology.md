@@ -51,6 +51,7 @@ DESS (Dynamic Execution and System Simulation) - Commercial
 
 > We are still working on the legal aspect to be able to distribute the bridge widely.
 > Meanwhile, we can connect privately to share it with you.
+> [pierre.nowodzienski@thalesgroup.com](mailto:pierre.nowodzienski@thalesgroup.com)
 - https://forum.mbse-capella.org/t/how-to-transform-capella-model-into-matlabs-simulink-model/5333
 
 ## Applications

@@ -56,6 +56,9 @@ DESS (Dynamic Execution and System Simulation) - Commercial
 Enhancing CubeSat design through Capella: a concrete application | Polit. Milano | Capella Days 2021
 - https://www.youtube.com/watch?v=OjBdTofp5wQ
 
+![image](https://user-images.githubusercontent.com/1320252/179624524-3c8809db-0caf-4881-8b7d-37337f349ed1.png)
+![image](https://user-images.githubusercontent.com/1320252/179625161-a1c065bc-fd4f-4241-8aaa-0d06285c9687.png)
+
 Modeling & Simulation of CubeSat-based Missions'Concept of Operations | Endurosat | Capella Webinar
 - https://www.youtube.com/watch?v=HhB-Ao1tpaY
 - https://www.slideshare.net/Obeo_corp/webinar-modeling-simulation-of-cubesatbased-missionsconcept-of-operations/

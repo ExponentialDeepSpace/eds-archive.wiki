@@ -13,6 +13,9 @@ Install
 Arcadia methodology
 - https://www.eclipse.org/capella/arcadia.html
 
+Brief introduction
+- https://www.eclipse.org/capella/features.html
+
 ## Git
 
 - https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.git.doc/html/GitAdapter/GitAdapter.mediawiki
@@ -21,6 +24,9 @@ Arcadia methodology
 
 What if you could simulate your Capella model ? | Thales | Capella Webinar
 - https://www.youtube.com/watch?v=PXnMfgEoTGM
+
+DESS (Dynamic Execution and System Simulation) - Commercial
+- http://www.pgmse.com/dess
 
 ## Applications
 

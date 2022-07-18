@@ -31,6 +31,10 @@ What if you could simulate your Capella model ? | Thales | Capella Webinar
 DESS (Dynamic Execution and System Simulation) - Commercial
 - http://www.pgmse.com/dess
 
+> We are still working on the legal aspect to be able to distribute the bridge widely.
+> Meanwhile, we can connect privately to share it with you.
+- https://forum.mbse-capella.org/t/how-to-transform-capella-model-into-matlabs-simulink-model/5333
+
 ## Applications
 
 Enhancing CubeSat design through Capella: a concrete application | Polit. Milano | Capella Days 2021

@@ -7,6 +7,12 @@ Pros:
 - Git integrated
 - Simulation supported (simulink*/need to test)
 
+Install
+- https://www.eclipse.org/capella/getstarted.html
+
+Arcadia methodology
+- https://www.eclipse.org/capella/arcadia.html
+
 ## Git
 
 - https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.git.doc/html/GitAdapter/GitAdapter.mediawiki

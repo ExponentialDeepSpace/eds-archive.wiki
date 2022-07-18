@@ -32,3 +32,4 @@ DESS (Dynamic Execution and System Simulation) - Commercial
 
 Modeling & Simulation of CubeSat-based Missions'Concept of Operations | Endurosat | Capella Webinar
 - https://www.youtube.com/watch?v=HhB-Ao1tpaY
+- https://www.slideshare.net/Obeo_corp/webinar-modeling-simulation-of-cubesatbased-missionsconcept-of-operations/

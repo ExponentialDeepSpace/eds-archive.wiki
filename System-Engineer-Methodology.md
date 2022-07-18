@@ -44,6 +44,8 @@ Online User Manual
 What if you could simulate your Capella model ? | Thales | Capella Webinar
 - https://www.youtube.com/watch?v=PXnMfgEoTGM
 
+- [Chaining Model Transformations for System Model Verification- Application to Verify Capella Model with Simulink, 2020_Duhiletal.-2020-ChainingModelTransformationsforSystemModelVe.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9136005/Chaining.Model.Transformations.for.System.Model.Verification-.Application.to.Verify.Capella.Model.with.Simulink.2020_Duhiletal.-2020-ChainingModelTransformationsforSystemModelVe.pdf)
+
 DESS (Dynamic Execution and System Simulation) - Commercial
 - http://www.pgmse.com/dess
 

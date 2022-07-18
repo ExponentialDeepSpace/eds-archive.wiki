@@ -69,7 +69,10 @@ Modeling & Simulation of CubeSat-based Missions'Concept of Operations | Endurosa
 
 # OpenMBEE
 
+![](https://user-images.githubusercontent.com/1320252/64935507-49fb4f00-d884-11e9-8713-8824adb053c8.jpg)
+
 - https://www.openmbee.org/projects.html
+- https://github.com/Open-MBEE/TMT-SysML-Model/tree/master/Presentations
 
 openmbeeguest/guest
 - https://mms.openmbee.org/alfresco/mmsapp/mms.html

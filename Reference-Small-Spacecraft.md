@@ -71,12 +71,21 @@ cortex-160-flight-computer
 
 ## Comm
 
-OpenLST
+### RF Communication
+
+OpenLST from PLANET
+- https://github.com/OpenLST/openlst
 - https://github.com/OpenLST/openlst/blob/master/open-lst/USERS_GUIDE.md
 - https://github.com/OpenLST/openlst-hw
 - [Development of an Open-Source Amateur Radio Transceiver for Small Satellites](https://www.ssdl.gatech.edu/sites/default/files/ssdl-files/papers/mastersProjects/SaborioR-8900.pdf)
 
-Phase4
+Phase4 from ORI and AMSAT
+- https://github.com/phase4space
+- https://github.com/phase4ground
+
+ITAR EAR Compliant
+- https://www.openresearch.institute/2021/09/13/itar-ear-regulatory-work-background-and-summary/
+
 
 ## OBC, onboard computer
 

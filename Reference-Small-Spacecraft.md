@@ -78,6 +78,8 @@ OpenLST from PLANET
 - https://github.com/OpenLST/openlst/blob/master/open-lst/USERS_GUIDE.md
 - https://github.com/OpenLST/openlst-hw
 - [Development of an Open-Source Amateur Radio Transceiver for Small Satellites](https://www.ssdl.gatech.edu/sites/default/files/ssdl-files/papers/mastersProjects/SaborioR-8900.pdf)
+  - [Development of an Open-Source Amateur Radio Transceiver for Small Satellites_SaborioR-8900.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9139043/Development.of.an.Open-Source.Amateur.Radio.Transceiver.for.Small.Satellites_SaborioR-8900.pdf)
+  - [Final-Saborio-Firmware-Development-for-an-Open-Source-Small-Satellite-Amateur-Radio-Transceiver.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9139054/Final-Saborio-Firmware-Development-for-an-Open-Source-Small-Satellite-Amateur-Radio-Transceiver.pdf)
 
 Phase4 from ORI and AMSAT
 - https://github.com/phase4space

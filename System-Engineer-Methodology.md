@@ -85,3 +85,9 @@ OpenMMBS X Capella
 
 openmbeeguest/guest
 - https://mms.openmbee.org/alfresco/mmsapp/mms.html
+
+## Applications
+
+- TMT
+- MODELS'21 OpenMBEE - Invited talk: Collaborative Design with Sedaro Satellite and OpenMBEE
+  - https://www.youtube.com/watch?v=9D9uSJKSt1A

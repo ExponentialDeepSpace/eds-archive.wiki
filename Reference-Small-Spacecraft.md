@@ -69,6 +69,15 @@ cortex-160-flight-computer
 - [Using CubeSat-micro-satellite technology to demonstrate the Autonomous Assembly of a Reconfigurable Space Telescope (AAReST), underwood2015.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9091057/Using.CubeSat-micro-satellite.technology.to.demonstrate.the.Autonomous.Assembly.of.a.Reconfigurable.Space.Telescope.AAReST.underwood2015.pdf)
 - [Camera Calibration from a Single Night Sky Image, CVPR2014_VRVis_2005_11_04_11_56_14.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/9091076/Camera.Calibration.from.a.Single.Night.Sky.Image.CVPR2014_VRVis_2005_11_04_11_56_14.pdf)
 
+## Comm
+
+OpenLST
+- https://github.com/OpenLST/openlst/blob/master/open-lst/USERS_GUIDE.md
+- https://github.com/OpenLST/openlst-hw
+- [Development of an Open-Source Amateur Radio Transceiver for Small Satellites](https://www.ssdl.gatech.edu/sites/default/files/ssdl-files/papers/mastersProjects/SaborioR-8900.pdf)
+
+Phase4
+
 ## OBC, onboard computer
 
 - [Development of an onboard computer (OBC) for a CubeSat, thesis, 2013](https://core.ac.uk/download/pdf/148365077.pdf)

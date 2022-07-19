@@ -1,3 +1,6 @@
+Database | nanosats.eu | Erik Kulu
+- https://airtable.com/shrafcwXODMMKeRgU/tbldJoOBP5wlNOJQY
+
 # Asteria
 
 ![Asteria_4_16 width-1800](https://user-images.githubusercontent.com/1320252/178411716-ab65bb99-8800-44ab-aa6e-b8b83e35ec49.jpg)

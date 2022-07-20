@@ -65,6 +65,9 @@ Enhancing CubeSat design through Capella: a concrete application | Polit. Milano
 Modeling & Simulation of CubeSat-based Missions'Concept of Operations | Endurosat | Capella Webinar
 - https://www.youtube.com/watch?v=HhB-Ao1tpaY
 - https://www.slideshare.net/Obeo_corp/webinar-modeling-simulation-of-cubesatbased-missionsconcept-of-operations/
+
+![image](https://user-images.githubusercontent.com/1320252/180095682-256d6445-5cd3-4779-8b75-6b34e5aab8be.png)
+
 - [Conops2M: Concept of Operations Modelling for CubeSat-based Space Missions, thesis, 2021](http://mtc-m21c.sid.inpe.br/col/sid.inpe.br/mtc-m21c/2021/02.21.20.48/doc/publicacao.pdf)
   - https://ronanarraes.com/tutorials/julia/the-satellitetoolbox-for-julia/
   - https://journals.sagepub.com/doi/10.1177/1063293X18804006

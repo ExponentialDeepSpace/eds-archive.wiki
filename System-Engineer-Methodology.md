@@ -41,6 +41,20 @@ Online User Manual
 
 ## Simulation
 
+### Python
+
+<img width="503" alt="Generations_from_metamodel" src="https://user-images.githubusercontent.com/1320252/181702375-50cc1448-f4fc-4bc4-84f2-692febbb2e61.png">
+
+- https://github.com/labs4capella/python4capella
+  - Python for Capella | Thales & Obeo | Capella Webinar
+    - https://www.youtube.com/watch?v=-LEx-stcAHA
+
+- https://github.com/DSD-DBS/py-capellambse/
+  - https://dsd-dbs.github.io/py-capellambse/start/intro-to-api.html
+  - https://github.com/DSD-DBS/py-capellambse/blob/master/examples/02%20Intro%20to%20Physical%20Architecture%20API.ipynb
+
+### Simulink
+
 What if you could simulate your Capella model ? | Thales | Capella Webinar
 - https://www.youtube.com/watch?v=PXnMfgEoTGM
 

@@ -47,3 +47,6 @@ objects tracking
 - https://github.com/jeyoder/StuffInSpace
   - https://ajmas.github.io/ThingsInSpace/
   - https://sky.rogue.space/
+
+test
+- https://ptsc.nssc.ac.cn/instruments

@@ -1,7 +1,7 @@
 ## 当前平台
 
 1. RPi + Linux + cFS
-2. tms570 + RTEMS + cFS
+2. [tms570](https://github.com/ExponentialDeepSpace/eds-archive/wiki/tms570%E6%9C%80%E5%B0%8F%E7%B3%BB%E7%BB%9F) + RTEMS + cFS
 
 备选平台： BeagleBone + RTEMS + cFS
 
@@ -15,7 +15,7 @@
 1. 与最终目标环境差别比较大
 1. 非实时
 
-## tms570 + RTEMS + cFS
+## [tms570](https://github.com/ExponentialDeepSpace/eds-archive/wiki/tms570%E6%9C%80%E5%B0%8F%E7%B3%BB%E7%BB%9F) + RTEMS + cFS
 ### 优势
 1. 最终目标平台，在开发过程中加深对系统理解
 

@@ -21,4 +21,5 @@ TI:
 1. [TPS65381-Q1](https://www.ti.com/product/TPS65381A-Q1)
 
 
+[ADI](https://www.analog.com/en/technical-articles/power-mgmt-solutions-for-aerospace-and-defense-apps.html)
 

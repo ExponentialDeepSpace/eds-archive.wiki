@@ -1,5 +1,5 @@
-动力学
-控制论
-数字信号处理
-电动机
-系统模型
+- [电动机](https://github.com/ExponentialDeepSpace/eds-archive/wiki/%E7%94%B5%E5%8A%A8%E6%9C%BA)
+- 控制论
+- 数字信号处理
+- 电动机
+- 系统模型

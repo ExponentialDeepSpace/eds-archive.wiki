@@ -26,6 +26,14 @@ References:
 - [5]: [固态电容 | 立创商城-专业的电子元器件现货采购平台](https://so.szlcsc.com/global.html?k=MLCC)
 - [7]: [金属 贴片电阻 mΩ | 立创商城-专业的电子元器件现货采购平台](https://so.szlcsc.com/global.html?k=%25E9%2587%2591%25E5%25B1%259E%2520%25E8%25B4%25B4%25E7%2589%2587%25E7%2594%25B5%25E9%2598%25BB%2520m%25CE%25A9)
 
+# Power stage
+
+## GaN
+
+合封带驱动器
+- [EPC2152](https://epc-co.com/epc/Portals/0/epc/documents/application-notes/How2AppNote017%20Design%20Compact%20Low-voltage%20BLDC%20Motor%20Drive%20Inverter%20GaN%20ePower%20Stage.pdf)
+- [LMG5200](https://www.ti.com.cn/tool/cn/TIDA-00909)
+
 # 导航授时系统
 
 - [GS50 GNSS Navigation](http://gnssmart.com/wp-content/uploads/2021/07/GranStal_Solutions_GNSSINS_Brochure_Ver4.1.2021_EN-1.pdf)

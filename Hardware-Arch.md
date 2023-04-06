@@ -1,4 +1,4 @@
-# tms570 最小系统
+# TMS570 最小系统
 
 1. SoC: tms570lc4357[^1, ^1.1]
 1. MRAM: MR4A16BCMA35[^1]
@@ -30,7 +30,7 @@ References:
 
 ## GaN
 
-合封带驱动器
+带驱动器合封
 - [EPC2152](https://epc-co.com/epc/Portals/0/epc/documents/application-notes/How2AppNote017%20Design%20Compact%20Low-voltage%20BLDC%20Motor%20Drive%20Inverter%20GaN%20ePower%20Stage.pdf)
 - [LMG5200](https://www.ti.com.cn/tool/cn/TIDA-00909)
 

@@ -49,6 +49,7 @@ References:
 MOS driver latch immunity site:infineon.com
 - [IRS2308](https://www.infineon.com/dgdl/Infineon-IRS2308-DataSheet-v01_10-EN.pdf) Iout ~ 300mA
 - [IR2110](https://www.infineon.com/dgdl/Infineon-IR2110-DataSheet-v01_00-EN.pdf) Iout = 2A
+- https://www.infineon.com/dgdl/Infineon-Space_power_management_solutions-ProductSelectionGuide-v01_01-EN.pdf
 
 DRV8301 (待评估选型）
 - https://www.ti.com/lit/ds/symlink/drv8301.pdf

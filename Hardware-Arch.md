@@ -47,6 +47,7 @@ References:
 ### MOSFET
 
 MCU Direct drive P&NMOS
+- [AONL32328](https://aosmd.com/sites/default/files/res/data_sheets/AONL32328.pdf) DFN4x3A, 30V, -7A, 45mOhm, VGS(th) < -1.3V (need radhard data)
 - [AO4616](https://atta.szlcsc.com/upload/public/pdf/source/20170620/1497944849629.pdf) SO8, 30V, -7A, 40mOhm, VGS(th) < -1.4V (need radhard data)
 - [AO6602](https://aosmd.com/sites/default/files/res/data_sheets/AO6602.pdf) TSOP-6, 30V, -2.7A, 95mOhm, VGS(th) < -1 ~ -1.4V (need radhard data)
 

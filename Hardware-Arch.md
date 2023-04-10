@@ -47,9 +47,11 @@ References:
 MCU Direct drive P&NMOS
 - [AO4616](https://atta.szlcsc.com/upload/public/pdf/source/20170620/1497944849629.pdf) 30V, 7A, VGS(th) < -1.4V
 
-![image](https://user-images.githubusercontent.com/1320252/230889232-121bc654-00b3-40fe-803f-e15a34a9aefb.png)
+### Driver
 
 MOS driver latch immunity site:infineon.com
+![image](https://user-images.githubusercontent.com/1320252/230889232-121bc654-00b3-40fe-803f-e15a34a9aefb.png)
+
 - [IRS2308](https://www.infineon.com/dgdl/Infineon-IRS2308-DataSheet-v01_10-EN.pdf) Iout ~ 300mA
 - [IR2110](https://www.infineon.com/dgdl/Infineon-IR2110-DataSheet-v01_00-EN.pdf) Iout = 2A
 - https://www.infineon.com/dgdl/Infineon-Space_power_management_solutions-ProductSelectionGuide-v01_01-EN.pdf

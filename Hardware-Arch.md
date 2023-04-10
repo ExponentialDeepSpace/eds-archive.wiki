@@ -42,6 +42,17 @@ References:
   - https://www.ti.com/lit/ds/symlink/lmg5200.pdf
   - https://www.ti.com.cn/cn/lit/ds/symlink/lmg5200.pdf
 
+## General
+
+![image](https://user-images.githubusercontent.com/1320252/230888722-da02d14f-94a4-4554-ad48-297b30c27cfb.png)
+
+MOS driver latch immunity site:infineon.com
+- [IRS2308](https://www.infineon.com/dgdl/Infineon-IRS2308-DataSheet-v01_10-EN.pdf)
+
+DRV8301 (待评估选型）
+- https://www.ti.com/lit/ds/symlink/drv8301.pdf
+- https://www.ti.com/lit/ug/slvu974/slvu974.pdf
+
 # 导航授时系统
 
 - [GS50 GNSS Navigation](http://gnssmart.com/wp-content/uploads/2021/07/GranStal_Solutions_GNSSINS_Brochure_Ver4.1.2021_EN-1.pdf)

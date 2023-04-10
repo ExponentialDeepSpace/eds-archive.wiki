@@ -44,6 +44,9 @@ References:
 
 ## General
 
+MCU Direct drive P&NMOS
+- [AO4616](https://atta.szlcsc.com/upload/public/pdf/source/20170620/1497944849629.pdf) 30V, 7A, VGS(th) < -1.4V
+
 ![image](https://user-images.githubusercontent.com/1320252/230889232-121bc654-00b3-40fe-803f-e15a34a9aefb.png)
 
 MOS driver latch immunity site:infineon.com

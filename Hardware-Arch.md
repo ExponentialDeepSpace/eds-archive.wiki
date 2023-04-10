@@ -38,6 +38,7 @@ References:
 带驱动器合封
 - [EPC2152](https://epc-co.com/epc/Portals/0/epc/documents/application-notes/How2AppNote017%20Design%20Compact%20Low-voltage%20BLDC%20Motor%20Drive%20Inverter%20GaN%20ePower%20Stage.pdf)
 - [LMG5200](https://www.ti.com.cn/tool/cn/TIDA-00909)
+  - https://www.ti.com.cn/cn/lit/ug/tiduce7b/tiduce7b.pdf
   - https://www.ti.com/lit/ds/symlink/lmg5200.pdf
   - https://www.ti.com.cn/cn/lit/ds/symlink/lmg5200.pdf
 

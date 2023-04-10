@@ -47,7 +47,7 @@ References:
 ### MOSFET
 
 MCU Direct drive P&NMOS
-- [AO4616](https://atta.szlcsc.com/upload/public/pdf/source/20170620/1497944849629.pdf) 30V, 7A, VGS(th) < -1.4V
+- [AO4616](https://atta.szlcsc.com/upload/public/pdf/source/20170620/1497944849629.pdf) 30V, 7A, VGS(th) < -1.4V (need radhard data)
 
 ### Driver
 

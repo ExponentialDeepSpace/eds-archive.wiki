@@ -46,7 +46,7 @@ References:
 
 ### MOSFET
 
-MCU Direct drive P&NMOS
+Si P&NMOS
 
 Full bridge
 - [AONL32328](https://aosmd.com/sites/default/files/res/data_sheets/AONL32328.pdf) DFN4x3A, 30V, -7A, 45mOhm, VGS(th) < -1.3V (need radhard data)

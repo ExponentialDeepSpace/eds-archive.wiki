@@ -29,7 +29,7 @@ References:
 - [^3]: [TID Tolerance of Popular CubeSat Components](https://github.com/ExponentialDeepSpace/eds-archive/files/9493856/TID.Tolerance.of.Popular.CubeSat.Components.pdf)
 - [4]: [Iris Radio (Deep-space radio for CubeSat missions) | PSB (Power Supply Board)](https://www.eoportal.org/satellite-missions/iris-radio#telecom-interface-overview)
 - [5]: [固态电容 | 立创商城-专业的电子元器件现货采购平台](https://so.szlcsc.com/global.html?k=MLCC)
-- [7]: [金属 贴片电阻 mΩ | 立创商城-专业的电子元器件现货采购平台](https://so.szlcsc.com/global.html?k=%25E9%2587%2591%25E5%25B1%259E%2520%25E8%25B4%25B4%25E7%2589%2587%25E7%2594%25B5%25E9%2598%25BB%2520m%25CE%25A9)
+- [6]: [金属 贴片电阻 mΩ | 立创商城-专业的电子元器件现货采购平台](https://so.szlcsc.com/global.html?k=%25E9%2587%2591%25E5%25B1%259E%2520%25E8%25B4%25B4%25E7%2589%2587%25E7%2594%25B5%25E9%2598%25BB%2520m%25CE%25A9)
 
 # Power stage
 

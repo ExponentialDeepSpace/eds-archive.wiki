@@ -7,6 +7,9 @@
 1. burn wires? [^2]
 5. Power supply
   - power management LT8610, LT8613, and LT3082 [^4]
+    - LT3082: 200mA Single Resistor Low Dropout Linear Regulator
+    - LT8610: 42V, 2.5A Synchronous Step-Down Regulator with 2.5µA Quiescent Current
+    - LT8613 - 42V, 6A Synchronous Step-Down Regulator with Current Sense and 3µA Quiescent Current
   - LET protection
     - MAX4373 + Si4465
     - [空间信息系统COTS技术下的抗辐射设计.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/11189265/COTS.pdf)

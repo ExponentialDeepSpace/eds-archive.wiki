@@ -8,6 +8,8 @@
 5. Power supply
   - power management LT8610, LT8613, and LT3082 [^4]
   - LET protection
+    - MAX4373 + Si4465
+    - [空间信息系统COTS技术下的抗辐射设计.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/11189265/COTS.pdf)
 7. 无源元件 [^5]
   - 陶瓷电容
     - X7R mlcc, -55~+125C, +-15%, 容量随电压非线性

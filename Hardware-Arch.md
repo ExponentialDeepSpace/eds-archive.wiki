@@ -11,7 +11,7 @@
     - [LT8610](https://www.analog.com/media/en/technical-documentation/data-sheets/8610fa.pdf): 42V, 2.5A Synchronous Step-Down Regulator with 2.5µA Quiescent Current
     - [LT8613](https://www.analog.com/media/en/technical-documentation/data-sheets/lt8613.pdf): 42V, 6A Synchronous Step-Down Regulator with Current Sense and 3µA Quiescent Current
   - LET protection
-    - MAX4373 + Si4465
+    - MAX4373 + Si4465DY
     - [空间信息系统COTS技术下的抗辐射设计.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/11189265/COTS.pdf)
 7. 无源元件 [^5]
   - 陶瓷电容

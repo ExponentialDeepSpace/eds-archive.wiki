@@ -59,7 +59,7 @@ Half bridge
 
 ![hTWGwEn5oN](https://user-images.githubusercontent.com/1320252/231128177-b783aa4f-dec9-4cfc-ac2a-772723e6924b.jpg)
 
-- [DRV8313](https://www.ti.com/lit/ds/slvsba5b/slvsba5b.pdf) Triple Half-H-Bridge Driver IC
+- [DRV8313](https://www.ti.com/lit/ds/slvsba5b/slvsba5b.pdf) Triple Half-H-Bridge Driver IC, 8~60V, 2.5-A Maximum Drive Current at 24 V, 25°C
 
 MOS driver latch immunity site:infineon.com
 ![image](https://user-images.githubusercontent.com/1320252/230889232-121bc654-00b3-40fe-803f-e15a34a9aefb.png)

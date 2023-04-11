@@ -59,7 +59,7 @@ Half bridge
 
 <!--- ![hTWGwEn5oN](https://user-images.githubusercontent.com/1320252/231128177-b783aa4f-dec9-4cfc-ac2a-772723e6924b.jpg) --->
 
-Integrated FET drivers
+Integrated FET drivers (need radhard data)
 - [DRV8311](https://www.ti.com/lit/ds/symlink/drv8311.pdf) Three-Phase PWM Motor Driver, 3~20V, 5A Peak, HS+LS 450mOhm@3V, 1A, 150℃
 - [DRV8313](https://www.ti.com/lit/ds/slvsba5b/slvsba5b.pdf) Triple Half-H-Bridge Driver IC, 8~60V, 2.5-A Maximum Drive Current at 24 V, 25°C
 

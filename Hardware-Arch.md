@@ -96,6 +96,8 @@ DRV8301 (待评估选型）
 
 # 参考设计
 
+- [A Guide to CubeSat Mission and Bus Design](https://pressbooks-dev.oer.hawaii.edu/epet302/)
+  - [2.3 Requirements](https://pressbooks-dev.oer.hawaii.edu/epet302/chapter/2-3/)
 - https://github.com/pycubed/hardware
   - https://vr3x.space/hardware/mainboard-v05
   - https://vr3x.space/hardware/batteryboard-v01

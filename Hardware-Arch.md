@@ -81,6 +81,19 @@ DRV8301 (待评估选型）
 
 - [GS50 GNSS Navigation](http://gnssmart.com/wp-content/uploads/2021/07/GranStal_Solutions_GNSSINS_Brochure_Ver4.1.2021_EN-1.pdf)
 
+# 可靠性设计
+
+- [NASA Small Satellite Reliability Initiative Knowledge Base](https://s3vi.ndc.nasa.gov/ssri-kb/)
+- https://www.nasa.gov/smallsat-institute/reliability-initiative
+  - https://www.nasa.gov/smallsat-institute/reliability-working-group-4
+    - https://www.nasa.gov/sites/default/files/atoms/files/smallsat_reliability_tim_summary.pdf
+      - [smallsat_reliability_tim_summary.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/12245085/smallsat_reliability_tim_summary.pdf)
+    - https://www.nasa.gov/sites/default/files/atoms/files/14-15_feb_2017_tim_observations_and_takeaways1.pdf
+      - [Small Satellite Reliability Technical Interchange Meeting (TIM-4)_14-15_feb_2017_tim_observations_and_takeaways1.pdf](https://github.com/ExponentialDeepSpace/eds-archive/files/12245099/Small.Satellite.Reliability.Technical.Interchange.Meeting.TIM-4._14-15_feb_2017_tim_observations_and_takeaways1.pdf)
+- [Reliability of CubeSats - Statistical Data, Developers' Beliefs and the Way Forward](https://digitalcommons.usu.edu/smallsat/2016/TS10AdvTech2/4/)
+  - https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=3397&context=smallsat
+
+
 # 参考设计
 
 - https://github.com/pycubed/hardware

@@ -80,3 +80,9 @@ DRV8301 (待评估选型）
 # 导航授时系统
 
 - [GS50 GNSS Navigation](http://gnssmart.com/wp-content/uploads/2021/07/GranStal_Solutions_GNSSINS_Brochure_Ver4.1.2021_EN-1.pdf)
+
+# 参考设计
+
+- https://github.com/pycubed/hardware
+  - https://vr3x.space/hardware/mainboard-v05
+  - https://vr3x.space/hardware/batteryboard-v01

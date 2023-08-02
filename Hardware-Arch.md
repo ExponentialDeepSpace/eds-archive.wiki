@@ -82,6 +82,7 @@ DRV8301 (待评估选型）
 - [GS50 GNSS Navigation](http://gnssmart.com/wp-content/uploads/2021/07/GranStal_Solutions_GNSSINS_Brochure_Ver4.1.2021_EN-1.pdf)
 
 # 可靠性设计
+
 ![image](https://github.com/ExponentialDeepSpace/eds-archive/assets/1320252/350eb499-8358-46a8-a96b-1df49852fc2f)
 - Fig. [PyCubed: An Open-Source, Radiation-Tested CubeSat Framework Programmable Entirely in Python](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?filename=0&article=4364&context=smallsat&type=additional0
 - [NASA Small Satellite Reliability Initiative Knowledge Base](https://s3vi.ndc.nasa.gov/ssri-kb/)

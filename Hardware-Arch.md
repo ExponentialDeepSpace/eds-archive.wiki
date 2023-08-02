@@ -84,7 +84,7 @@ DRV8301 (待评估选型）
 # 可靠性设计
 
 ![image](https://github.com/ExponentialDeepSpace/eds-archive/assets/1320252/350eb499-8358-46a8-a96b-1df49852fc2f)
-- Fig. [PyCubed: An Open-Source, Radiation-Tested CubeSat Framework Programmable Entirely in Python](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?filename=0&article=4364&context=smallsat&type=additional0
+- Fig. [PyCubed: An Open-Source, Radiation-Tested CubeSat Framework Programmable Entirely in Python](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?filename=0&article=4364&context=smallsat&type=additional0)
 - [NASA Small Satellite Reliability Initiative Knowledge Base](https://s3vi.ndc.nasa.gov/ssri-kb/)
 - https://www.nasa.gov/smallsat-institute/reliability-initiative
   - https://www.nasa.gov/smallsat-institute/reliability-working-group-4
@@ -100,6 +100,7 @@ DRV8301 (待评估选型）
 
 - [A Guide to CubeSat Mission and Bus Design](https://pressbooks-dev.oer.hawaii.edu/epet302/)
   - [2.3 Requirements](https://pressbooks-dev.oer.hawaii.edu/epet302/chapter/2-3/)
-- https://github.com/pycubed/hardware
-  - https://vr3x.space/hardware/mainboard-v05
-  - https://vr3x.space/hardware/batteryboard-v01
+- [PyCubed: An Open-Source, Radiation-Tested CubeSat Framework Programmable Entirely in Python](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?filename=0&article=4364&context=smallsat&type=additional0)
+  - https://github.com/pycubed/hardware
+    - https://vr3x.space/hardware/mainboard-v05
+    - https://vr3x.space/hardware/batteryboard-v01
